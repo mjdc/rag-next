@@ -1,0 +1,53 @@
+{
+  "name": "rag-next",
+  "version": "1.0.0",
+  "description": "A modular, full-stack RAG package for Next.js with support for Gemini File Search PDF ingestion.",
+  "keywords": [
+    "nextjs",
+    "rag",
+    "gemini",
+    "ai",
+    "pdf",
+    "chat",
+    "react",
+    "google-genai"
+  ],
+  "author": "",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "browser": {
+    "fs": false,
+    "path": false,
+    "os": false
+  },
+  "scripts": {
+    "clean": "rm -rf dist",
+    "build": "npm run clean && tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0",
+    "@types/react": "^18.2.36",
+    "react": "^18.2.0",
+    "next": "^14.0.0",
+    "tailwindcss": "^3.3.0",
+    "@google/genai": "^1.0.0"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "next": ">=14.0.0",
+    "tailwindcss": ">=3.0.0",
+    "@google/genai": "^1.0.0"
+  },
+  "license": "MIT",
+  "files": [
+    "dist",
+    "src"
+  ]
+}
